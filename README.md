@@ -1,10 +1,20 @@
-# Omar Turky · Software Engineer
+# Omar Turky · Full-Stack Software Engineer
 
-I help product teams split large Angular applications into parts they can release independently.
+I build business web apps with **Angular, ASP.NET Core and SQL**. I help teams replace spreadsheet handoffs with software that shows who owns a request, what changed and what needs a decision.
 
-**Can you update one app while a user is still working in another?** In [Angular Release Lab](https://omarturky.github.io/angular-release-lab/), add a request, switch the Dispatch app to v2, then roll it back. Your request count and reporting period stay put. If the update fails to load, the old version keeps running.
+[Discuss a project on Upwork](https://www.upwork.com/freelancers/~01c0931510eb6d02b1) · [View my portfolio](https://omar-turky.vercel.app/) · [Try Angular Release Lab](https://omarturky.github.io/angular-release-lab/)
 
-[Try the live demo](https://omarturky.github.io/angular-release-lab/) · [Explore the code](https://github.com/omarturky/angular-release-lab) · [Read the browser tests](https://github.com/omarturky/angular-release-lab/blob/main/test/browser.test.cjs) · [View my portfolio](https://omar-turky.vercel.app/)
+## What I can build for you
+
+- **A first release for your SaaS product.** Start with one complete workflow, from the Angular screens through a C# REST API to the SQL data model. Examples include booking a service, assigning a lead or approving an order.
+- **A workspace for your team.** Give staff a dashboard to track inventory, review requests and see an approval history. Define what each role can view or change.
+- **New features for an existing app.** Connect a payment provider, show live updates or trace a bug across the interface and the API. Add tests for the steps that matter to users.
+
+## Angular architecture in practice
+
+**Can you update one app while someone is still working in another?** In [Angular Release Lab](https://omarturky.github.io/angular-release-lab/), add a request, switch Dispatch to v2, then roll it back. Your request count and reporting period stay put. If the update fails to load, the old version keeps running.
+
+[Explore the source code](https://github.com/omarturky/angular-release-lab) · [Read the browser tests](https://github.com/omarturky/angular-release-lab/blob/main/test/browser.test.cjs)
 
 [![Angular Release Lab showing the updated Dispatch queue between Intake and Reports. All data is fictional.](https://raw.githubusercontent.com/omarturky/angular-release-lab/main/demo.png)](https://omarturky.github.io/angular-release-lab/)
 
@@ -16,4 +26,4 @@ I help product teams split large Angular applications into parts they can releas
 
 The demo uses fictional data. Client work is described at a high level.
 
-[Discuss a project on Upwork](https://www.upwork.com/freelancers/~01c0931510eb6d02b1)
+**Have a workflow in mind?** [Tell me on Upwork](https://www.upwork.com/freelancers/~01c0931510eb6d02b1) who uses it and where they get stuck. I’ll suggest a first milestone and how to test it.
